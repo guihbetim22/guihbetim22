@@ -20,7 +20,8 @@
 ### 📊 Estatísticas no GitHub
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=guihbetim22&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+  <img height="165em" src="https://streak-stats.demolab.com?user=guihbetim22&theme=tokyonight&hide_border=true&locale=pt_BR"/>
+  <img height="165em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=guihbetim22&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"/>
 </div>
 
 ---
