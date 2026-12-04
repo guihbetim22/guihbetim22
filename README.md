@@ -22,8 +22,8 @@
 ### 📊 Estatísticas no GitHub
 
 <div align="center">
-  <img height="199em" src="https://streak-stats.demolab.com?user=guihbetim22&theme=tokyonight&hide_border=true&locale=pt_BR"/>
-  <img height="199em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=guihbetim22&layout=donut&card_width=310&size_weight=0&count_weight=1&hide=css,html,nix&theme=tokyonight&hide_border=true&locale=pt-br"/>
+  <img width="49%" src="https://streak-stats.demolab.com?user=guihbetim22&theme=tokyonight&hide_border=true&locale=pt_BR"/>
+  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=guihbetim22&layout=donut&card_width=360&size_weight=0&count_weight=1&hide=css,html,nix&theme=tokyonight&hide_border=true&locale=pt-br"/>
 </div>
 
 ---
