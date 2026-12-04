@@ -23,7 +23,7 @@
 
 <div align="center">
   <img width="49%" src="https://streak-stats.demolab.com?user=guihbetim22&theme=tokyonight&hide_border=true&locale=pt_BR"/>
-  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=guihbetim22&layout=normal&card_width=495&size_weight=0&count_weight=1&hide=css,html,nix&theme=tokyonight&hide_border=true&locale=pt-br"/>
+  <img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=guihbetim22&layout=normal&card_width=535&size_weight=0&count_weight=1&hide=css,html,nix&theme=tokyonight&hide_border=true&locale=pt-br"/>
 </div>
 
 ---
