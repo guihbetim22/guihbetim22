@@ -1,8 +1,8 @@
 # Olá, eu sou o Guilherme Betim 👋
 
-🎓 Graduando em **Ciência da Computação** (conclusão em Dezembro/2026) com foco em **Análise e Engenharia de Dados**.
-💼 Experiência prévia com telemetria de chamados, indicadores de SLA, modelagem de bancos relacionais e dashboards gerenciais.
-📍 Curitiba, PR — Brasil
+- 🎓 Graduando em **Ciência da Computação** (conclusão em Dezembro/2026) com foco em **Análise e Engenharia de Dados**.  
+- 💼 Experiência prévia com telemetria de chamados, indicadores de SLA, modelagem de bancos relacionais e dashboards gerenciais.  
+- 📍 Curitiba, PR — Brasil  
 
 ---
 
